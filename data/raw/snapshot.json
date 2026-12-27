@@ -1,0 +1,16 @@
+{
+  "source": "NASA Exoplanet Archive, KOI cumulative table (TAP)",
+  "tap_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT * FROM cumulative",
+  "downloaded_at_utc": "2026-12-26T04:23:21.355315+00:00",
+  "rows": 9564,
+  "columns": 153,
+  "counts_by_disposition": {
+    "FALSE POSITIVE": 4839,
+    "CONFIRMED": 2748,
+    "CANDIDATE": 1977
+  },
+  "sha256": "a85348f20082d24fb14d4a05a9a44c644b801998fad7cec36f8980eb1f0a69ab",
+  "bytes": 11843781,
+  "file": "data/raw/koi_cumulative.csv"
+}

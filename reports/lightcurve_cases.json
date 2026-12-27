@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "confirmed",
+    "kepoi_name": "K00757.01",
+    "kepid": 10910878,
+    "period_days": 16.06864674,
+    "epoch_bkjd": 173.621937,
+    "probability": 1.0,
+    "status": "search failed: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /api/v0/invoke (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+    "kind": "false_positive",
+    "kepoi_name": "K01803.02",
+    "kepid": 4349442,
+    "period_days": 12.720298433,
+    "epoch_bkjd": 140.3669017,
+    "probability": 1.0,
+    "status": "search failed: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /portal/Mashup/Mashup.asmx/columnsconfig (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+    "kind": "candidate",
+    "kepoi_name": "K04735.01",
+    "kepid": 11338056,
+    "period_days": 2.87998334,
+    "epoch_bkjd": 131.48485,
+    "probability": 0.047619047619047616,
+    "status": "search failed: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Max retries exceeded with url: /portal/Mashup/Mashup.asmx/columnsconfig (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  }
+]
